@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /send.php
+# После покупки домена: Sitemap: https://ДОМЕН/sitemap.xml

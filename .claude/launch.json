@@ -1,0 +1,1 @@
+{"version":"0.0.1","configurations":[{"name":"atom-site","runtimeExecutable":"node","runtimeArgs":["dev-server.mjs"],"port":5173}]}

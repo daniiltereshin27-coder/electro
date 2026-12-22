@@ -1,0 +1,14 @@
+{
+  "name": "atom-afg-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node dev-server.mjs",
+    "build": "node build-anim.mjs",
+    "release": "node release.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "terser": "^5.0.0"
+  }
+}

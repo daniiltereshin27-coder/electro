@@ -1,0 +1,19 @@
+{
+  "company": { "name": "Sinergy Electric", "legal": null, "inn": null, "ogrn": null, "phone": null, "email": null, "address": null, "geo": null, "hours": null },
+  "models": [
+    { "id": "afg-50", "name": "АФГ-50", "current": 50, "mount": null, "priceFrom": null, "leadTime": null },
+    { "id": "afg-75", "name": "АФГ-75", "current": 75, "mount": null, "priceFrom": null, "leadTime": null },
+    { "id": "afg-100", "name": "АФГ-100", "current": 100, "mount": null, "priceFrom": null, "leadTime": null },
+    { "id": "afg-150", "name": "АФГ-150", "current": 150, "mount": null, "priceFrom": null, "leadTime": null },
+    { "id": "afg-200", "name": "АФГ-200", "current": 200, "mount": null, "priceFrom": null, "leadTime": null },
+    { "id": "afg-300", "name": "АФГ-300", "current": 300, "mount": null, "priceFrom": null, "leadTime": null }
+  ],
+  "docs": [
+    { "title": "Каталог активных фильтров гармоник", "file": "docs/catalog.pdf" },
+    { "title": "Типовые схемы подключения", "file": "docs/schemes.pdf" },
+    { "title": "Модельный ряд АФГ", "file": "docs/afg-range.pdf" },
+    { "title": "Модельный ряд АФКР", "file": "docs/afkr-range.pdf" }
+  ],
+  "stats": [],
+  "metrikaId": null
+}

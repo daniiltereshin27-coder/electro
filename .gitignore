@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Настройки с почтой и токеном Telegram: в репозитории только образец publish.config.sample.json
+publish.config.json
+send.config.php
+.env*
+
+# Создаётся командой npm run release
+публикация/
+публикация.zip
