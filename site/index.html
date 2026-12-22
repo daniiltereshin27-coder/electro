@@ -34,10 +34,10 @@
   setTimeout(function () { if (!window.atomAnim) c.remove('anim', 'preloading'); }, 6000);
 })(document.documentElement);
 </script>
-<link rel="stylesheet" href="css/style.min.css?v=32d57d87">
+<link rel="stylesheet" href="css/style.min.css?v=5cbadb03">
 <script src="js/main.min.js?v=e77da66c" defer></script>
 <!-- GSAP + ScrollTrigger + Lenis + js/anim.js; страница берёт сжатые *.min.css, *.min.js и anim.bundle.js: после правки style.css, main.js или anim.js выполнить npm run build -->
-<script src="js/anim.bundle.js?v=cee2d1c1" defer></script>
+<script src="js/anim.bundle.js?v=73dc81ef" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Как понять, что на объекте проблема с гармониками?","acceptedAnswer":{"@type":"Answer","text":"Признаки: греются кабели и трансформаторы без перегрузки, ложно срабатывают автоматы, гудит оборудование, сбоят контроллеры и ИБП. Точно покажет замер анализатором качества электроэнергии. Поможем организовать замер."}},{"@type":"Question","name":"Какие данные нужны для подбора АФГ?","acceptedAnswer":{"@type":"Answer","text":"Однолинейная схема, мощность трансформатора, список нелинейных нагрузок (ЧРП, ИБП, печи) и, желательно, замеры THDi по току. По этим данным рассчитаем ток фильтра."}},{"@type":"Question","name":"Чем активный фильтр лучше пассивного?","acceptedAnswer":{"@type":"Answer","text":"Работает по всему спектру со 2-й по 50-ю гармонику, сам подстраивается под изменение нагрузки и не входит в резонанс с сетью."}},{"@type":"Question","name":"Где устанавливается фильтр?","acceptedAnswer":{"@type":"Answer","text":"На вводе 0,4 кВ (центральная компенсация) или рядом с крупной нелинейной нагрузкой (локальная). Схему выбираем по замерам."}},{"@type":"Question","name":"Работаете ли вы с физлицами?","acceptedAnswer":{"@type":"Answer","text":"Нет, только с юридическими лицами и ИП."}}]}</script>
 </head>
 <body>
@@ -104,17 +104,17 @@
 <section class="hero dark" id="hero">
   <div class="hero-text">
     <p class="hero-slogan"><span class="ln"><span>Энергия без</span></span> <span class="ln"><span class="glitch" data-text="искажений">искажений</span></span></p>
-    <h1 class="hero-h1" data-hero>Активные фильтры гармоник (АФГ) для промышленных сетей 380&nbsp;В</h1>
-    <p class="hero-sub" data-hero>Снижаем гармонические искажения и компенсируем реактивную мощность в одном устройстве. Подбор, поставка и запуск по всей России.</p>
-    <div class="hero-btns" data-hero>
+    <h1 class="hero-h1">Активные фильтры гармоник (АФГ) для промышленных сетей 380&nbsp;В</h1>
+    <p class="hero-sub">Снижаем гармонические искажения и компенсируем реактивную мощность в одном устройстве. Подбор, поставка и запуск по всей России.</p>
+    <div class="hero-btns">
       <a class="btn btn-main hero-cta" href="#request" data-modal="select" data-goal="click_hero_select">Подобрать фильтр <svg class="i" aria-hidden="true"><use href="#i-chevron-right"/></svg></a>
       <a class="btn btn-ghost" href="docs/catalog.pdf" data-doc="docs/catalog.pdf" data-goal="click_catalog_download" download>Скачать каталог <svg class="i" aria-hidden="true"><use href="#i-download"/></svg></a>
     </div>
     <ul class="perks">
-      <li data-hero><svg class="i" aria-hidden="true"><use href="#i-shield-check"/></svg>Гарантия 2&nbsp;года</li>
-      <li data-hero><svg class="i" aria-hidden="true"><use href="#i-audio-waveform"/></svg>Гармоники и реактив в&nbsp;одном устройстве</li>
-      <li data-hero><svg class="i" aria-hidden="true"><use href="#i-package-check"/></svg>Прямые поставки, склад ЗИП</li>
-      <li data-hero><svg class="i" aria-hidden="true"><use href="#i-monitor-check"/></svg>Удалённый мониторинг 24/7</li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-shield-check"/></svg>Гарантия 2&nbsp;года</li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-audio-waveform"/></svg>Гармоники и реактив в&nbsp;одном устройстве</li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-package-check"/></svg>Прямые поставки, склад ЗИП</li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-monitor-check"/></svg>Удалённый мониторинг 24/7</li>
     </ul>
   </div>
 

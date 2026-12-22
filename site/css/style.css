@@ -269,9 +269,8 @@ h3 { color: var(--head); font-weight: 600; font-size: 20px; line-height: 28px; l
   .node[data-id="metal"] .node-src, .node[data-id="warehouse"] .node-src { margin-left: -160px; }
 }
 
-/* Начальные состояния: только если анимации включены */
-.anim .hero-slogan .ln > span { transform: translateY(110%); }
-.anim [data-hero], .anim .tag, .anim .node-name, .anim .link-dot, .anim .afg-text { opacity: 0; }
+/* Начальные состояния: только если анимации включены. Текст первого экрана не прячем: он виден сразу, не дожидаясь сцены */
+.anim .tag, .anim .node-name, .anim .link-dot, .anim .afg-text { opacity: 0; }
 .anim .link-line, .anim .link-glow { stroke-dasharray: 100 200; stroke-dashoffset: 100.5; }
 .glitch { will-change: transform; }
 

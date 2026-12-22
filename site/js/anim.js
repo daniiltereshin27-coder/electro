@@ -165,7 +165,16 @@ const videoReady = new Promise(ok => {
   setTimeout(ok, 2500, false);
 });
 
+/* Помеха на слове «искажений»: 3 кадра по 100 мс, затем «очистка». Текст при этом всё время на экране и видео не ждёт */
+const glitch = () => {
+  const g = $('.glitch'), tl = gsap.timeline({ delay: .8 });
+  [[14, 7, -5], [-11, -6, 6], [7, 4, -3]].forEach(([skew, r, b], i) =>
+    tl.set(g, { skewX: skew, x: r, textShadow: `${r}px 0 rgba(255,45,85,.75), ${b}px 0 rgba(0,225,255,.7)` }, i * .1));
+  tl.set(g, { skewX: 0, x: 0, textShadow: 'none' }, .3);
+};
+
 const playHero = async () => {
+  glitch();
   const canPlay = await videoReady;
   const tl = gsap.timeline({ onComplete: heroIdle });
   const lit = $('.scene-last');
@@ -189,14 +198,6 @@ const playHero = async () => {
       .fromTo($('.node-name', nodes[i]), { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: .5 }, at + .25);
   });
 
-  const g = $('.glitch');
-  tl.to('.hero-slogan .ln > span', { y: 0, yPercent: 0, duration: .8, stagger: .12 }, 2.5);
-  /* помеха: 3 кадра по 100 мс, затем «очистка» */
-  [[14, 7, -5], [-11, -6, 6], [7, 4, -3]].forEach(([skew, r, b], i) =>
-    tl.set(g, { skewX: skew, x: r, textShadow: `${r}px 0 rgba(255,45,85,.75), ${b}px 0 rgba(0,225,255,.7)` }, 2.95 + i * .1));
-  tl.set(g, { skewX: 0, x: 0, textShadow: 'none' }, 3.25);
-
-  tl.fromTo('[data-hero]', { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: .7, stagger: .09, clearProps: 'transform' }, 3.5);
   tl.fromTo('.tag', { opacity: 0, y: 14, scale: .96 }, { opacity: 1, y: 0, scale: 1, duration: .5, stagger: .1 }, 4);
   const c = { p: 0 }, tT = $('[data-tag=thdi]'), tC = $('[data-tag=cos]');
   tl.to(c, {
